@@ -2,6 +2,6 @@
 
 [Abre el probador Odejeancris](https://odejeancris-colores-pijama.pointykangaroo16.chatgpt.site)
 
-Incluye la foto blanca original y 19 fotos de color realizadas en Flow. Toca los botones laterales para cambiar el frente de la camiseta. La nieve y las luces solo aparecen en el probador; también se puede descargar el PNG transparente y el PDF.
+El probador muestra 18 tonos: la foto blanca original y 17 fotos de color realizadas en Flow. Selecciona un botón con borde de costura para cambiar solo el frente de la camiseta. Las ramas, los adornos, las luces y la nieve se muestran detrás de la prenda, que conserva su recorte transparente.
 
-El tono en pantalla es una referencia y puede variar respecto a la tela física.
+Los tonos en pantalla son una referencia y pueden variar respecto a la tela física.
