@@ -1,0 +1,116 @@
+[
+  {
+    "id": "negro",
+    "name": "Negro",
+    "hex": "#171717",
+    "src": "medios/camiseta-negro.webp"
+  },
+  {
+    "id": "gris-oscuro",
+    "name": "Gris oscuro",
+    "hex": "#494949",
+    "src": "medios/camiseta-gris-oscuro.webp"
+  },
+  {
+    "id": "azul-marino",
+    "name": "Azul marino",
+    "hex": "#192641",
+    "src": "medios/camiseta-azul-marino.webp"
+  },
+  {
+    "id": "azul",
+    "name": "Azul",
+    "hex": "#0852a0",
+    "src": "medios/camiseta-azul.webp"
+  },
+  {
+    "id": "celeste",
+    "name": "Celeste",
+    "hex": "#91d0e6",
+    "src": "medios/camiseta-celeste.webp"
+  },
+  {
+    "id": "turquesa",
+    "name": "Turquesa",
+    "hex": "#30b3bc",
+    "src": "medios/camiseta-turquesa.webp"
+  },
+  {
+    "id": "verde",
+    "name": "Verde",
+    "hex": "#258355",
+    "src": "medios/camiseta-verde.webp"
+  },
+  {
+    "id": "verde-oscuro",
+    "name": "Verde oliva",
+    "hex": "#4c5838",
+    "src": "medios/camiseta-verde-oscuro.webp"
+  },
+  {
+    "id": "beige",
+    "name": "Beige",
+    "hex": "#c8b897",
+    "src": "medios/camiseta-beige.webp"
+  },
+  {
+    "id": "mostaza",
+    "name": "Mostaza",
+    "hex": "#bc841c",
+    "src": "medios/camiseta-mostaza.webp"
+  },
+  {
+    "id": "amarillo",
+    "name": "Amarillo",
+    "hex": "#f3cb52",
+    "src": "medios/camiseta-amarillo.webp"
+  },
+  {
+    "id": "naranja",
+    "name": "Naranja",
+    "hex": "#dd8243",
+    "src": "medios/camiseta-naranja.webp"
+  },
+  {
+    "id": "coral",
+    "name": "Coral",
+    "hex": "#e98375",
+    "src": "medios/camiseta-coral.webp"
+  },
+  {
+    "id": "rojo",
+    "name": "Rojo",
+    "hex": "#ad2027",
+    "src": "medios/camiseta-rojo.webp"
+  },
+  {
+    "id": "vino",
+    "name": "Vino",
+    "hex": "#601f36",
+    "src": "medios/camiseta-vino.webp"
+  },
+  {
+    "id": "fucsia",
+    "name": "Fucsia",
+    "hex": "#ca366d",
+    "src": "medios/camiseta-fucsia.webp"
+  },
+  {
+    "id": "rosa",
+    "name": "Rosa",
+    "hex": "#e889a6",
+    "src": "medios/camiseta-rosa.webp"
+  },
+  {
+    "id": "lila",
+    "name": "Lila",
+    "hex": "#b5a1b7",
+    "src": "medios/camiseta-lila.webp"
+  },
+  {
+    "id": "morado",
+    "name": "Morado",
+    "hex": "#542c67",
+    "src": "medios/camiseta-morado.webp"
+  }
+]
