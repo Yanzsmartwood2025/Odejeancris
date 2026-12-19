@@ -27,7 +27,7 @@
     "id": "celeste",
     "name": "Celeste",
     "hex": "#91d0e6",
-    "src": "medios/camiseta-celeste.webp"
+    "src": "medios/camiseta-celeste-v2.webp"
   },
   {
     "id": "turquesa",
@@ -51,7 +51,8 @@
     "id": "beige",
     "name": "Beige",
     "hex": "#c8b897",
-    "src": "medios/camiseta-beige.webp"
+    "src": "medios/camiseta-azul-marino.webp",
+    "tinte": "beige"
   },
   {
     "id": "mostaza",
@@ -81,7 +82,8 @@
     "id": "rojo",
     "name": "Rojo",
     "hex": "#ad2027",
-    "src": "medios/camiseta-rojo.webp"
+    "src": "medios/camiseta-azul-marino.webp",
+    "tinte": "rojo"
   },
   {
     "id": "vino",
@@ -111,6 +113,6 @@
     "id": "morado",
     "name": "Morado",
     "hex": "#542c67",
-    "src": "medios/camiseta-morado.webp"
+    "src": "medios/camiseta-morado-v2.webp"
   }
 ]
